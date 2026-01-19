@@ -1,0 +1,147 @@
+{
+  "entryAnalysis": [
+    {
+      "entry": "Escada de Emergência",
+      "path": "Escada de Emergência -\u003e Escritório 1 -\u003e Corredor 1 -\u003e Escada 3 -\u003e Hall -\u003e Segurança -\u003e Corredor 2 -\u003e Escada 4 -\u003e Escritório 3 -\u003e Escada 5 -\u003e Laboratório -\u003e Alvo",
+      "cost": 200.0
+    },
+    {
+      "entry": "Garagem",
+      "path": "Garagem -\u003e Escada de Emergência -\u003e Escritório 1 -\u003e Corredor 1 -\u003e Escada 3 -\u003e Hall -\u003e Segurança -\u003e Corredor 2 -\u003e Escada 4 -\u003e Escritório 3 -\u003e Escada 5 -\u003e Laboratório -\u003e Alvo",
+      "cost": 200.0
+    },
+    {
+      "entry": "Heliporto",
+      "path": "Heliporto -\u003e Escada 6 -\u003e Camaratas -\u003e Escada 5 -\u003e Laboratório -\u003e Alvo",
+      "cost": 185.0
+    },
+    {
+      "entry": "Porteiro",
+      "path": "Porteiro -\u003e Escada 2 -\u003e Corredor 1 -\u003e Escada 3 -\u003e Hall -\u003e Segurança -\u003e Corredor 2 -\u003e Escada 4 -\u003e Escritório 3 -\u003e Escada 5 -\u003e Laboratório -\u003e Alvo",
+      "cost": 200.0
+    },
+    {
+      "entry": "Escada de Emergência",
+      "path": "Laboratório -\u003e Escada 5 -\u003e Escritório 3 -\u003e Escada 4 -\u003e Corredor 2 -\u003e Segurança -\u003e Hall -\u003e Escada 3 -\u003e Corredor 1 -\u003e Escritório 1 -\u003e Escada de Emergência -\u003e Saída",
+      "cost": 220.0
+    },
+    {
+      "entry": "Garagem",
+      "path": "Laboratório -\u003e Escada 5 -\u003e Escritório 3 -\u003e Escada 4 -\u003e Corredor 2 -\u003e Segurança -\u003e Hall -\u003e Escada 3 -\u003e Corredor 1 -\u003e Escritório 1 -\u003e Escada de Emergência -\u003e Garagem -\u003e Saída",
+      "cost": 220.0
+    },
+    {
+      "entry": "Heliporto",
+      "path": "Laboratório -\u003e Escada 5 -\u003e Camaratas -\u003e Escada 6 -\u003e Heliporto -\u003e Saída",
+      "cost": 35.0
+    },
+    {
+      "entry": "Porteiro",
+      "path": "Laboratório -\u003e Escada 5 -\u003e Escritório 3 -\u003e Escada 4 -\u003e Corredor 2 -\u003e Segurança -\u003e Hall -\u003e Escada 3 -\u003e Corredor 1 -\u003e Escada 2 -\u003e Porteiro -\u003e Saída",
+      "cost": 245.0
+    }
+  ],
+  "movements": [
+    {
+      "building": "Escada 6",
+      "enemies": [
+        {
+          "name": "badguy3",
+          "life": 50,
+          "power": 25
+        },
+        {
+          "name": "badguy3",
+          "life": 50,
+          "power": 25
+        }
+      ],
+      "items": [
+        "colete"
+      ],
+      "playerLife": 100
+    },
+    {
+      "building": "Camaratas",
+      "enemies": [
+        {
+          "name": "badguy16",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy16",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy21",
+          "life": 50,
+          "power": 30
+        },
+        {
+          "name": "badguy21",
+          "life": 50,
+          "power": 30
+        }
+      ],
+      "items": [
+        "kit de vida"
+      ],
+      "playerLife": 105
+    },
+    {
+      "building": "Escada 5",
+      "enemies": [],
+      "items": [],
+      "playerLife": 80
+    },
+    {
+      "building": "Laboratório",
+      "enemies": [
+        {
+          "name": "badguy12",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy12",
+          "life": 50,
+          "power": 15
+        }
+      ],
+      "items": [],
+      "playerLife": 80
+    },
+    {
+      "building": "Escada 5",
+      "enemies": [],
+      "items": [],
+      "playerLife": 65
+    },
+    {
+      "building": "Camaratas",
+      "enemies": [
+        {
+          "name": "badguy9",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy9",
+          "life": 50,
+          "power": 15
+        }
+      ],
+      "items": [],
+      "playerLife": 65
+    },
+    {
+      "building": "Escada 6",
+      "enemies": [],
+      "items": [],
+      "playerLife": 50
+    }
+  ],
+  "missionResult": "Missão concluída com sucesso!"
+}

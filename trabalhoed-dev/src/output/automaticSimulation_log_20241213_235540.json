@@ -1,0 +1,154 @@
+{
+  "entryAnalysis": [],
+  "movements": [
+    {
+      "building": "Heliporto",
+      "enemies": [
+        {
+          "name": "badguy1",
+          "life": 50,
+          "power": 5
+        },
+        {
+          "name": "badguy1",
+          "life": 50,
+          "power": 5
+        },
+        {
+          "name": "badguy2",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy2",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy12",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy12",
+          "life": 50,
+          "power": 15
+        }
+      ],
+      "items": [],
+      "playerLife": 100
+    },
+    {
+      "building": "Escada 6",
+      "enemies": [],
+      "items": [
+        "colete"
+      ],
+      "playerLife": 65
+    },
+    {
+      "building": "Camaratas",
+      "enemies": [
+        {
+          "name": "badguy24",
+          "life": 50,
+          "power": 20
+        },
+        {
+          "name": "badguy24",
+          "life": 50,
+          "power": 20
+        },
+        {
+          "name": "badguy7",
+          "life": 50,
+          "power": 20
+        },
+        {
+          "name": "badguy7",
+          "life": 50,
+          "power": 20
+        },
+        {
+          "name": "badguy20",
+          "life": 50,
+          "power": 20
+        },
+        {
+          "name": "badguy20",
+          "life": 50,
+          "power": 20
+        }
+      ],
+      "items": [
+        "kit de vida"
+      ],
+      "playerLife": 95
+    },
+    {
+      "building": "Escada 5",
+      "enemies": [],
+      "items": [],
+      "playerLife": 35
+    },
+    {
+      "building": "Laboratório",
+      "enemies": [
+        {
+          "name": "badguy21",
+          "life": 50,
+          "power": 30
+        },
+        {
+          "name": "badguy21",
+          "life": 50,
+          "power": 30
+        }
+      ],
+      "items": [],
+      "playerLife": 35
+    },
+    {
+      "building": "Escada 5",
+      "enemies": [
+        {
+          "name": "badguy20",
+          "life": 50,
+          "power": 20
+        },
+        {
+          "name": "badguy20",
+          "life": 50,
+          "power": 20
+        }
+      ],
+      "items": [],
+      "playerLife": 25
+    },
+    {
+      "building": "Escritório 3",
+      "enemies": [],
+      "items": [],
+      "playerLife": 5
+    },
+    {
+      "building": "Escada 4",
+      "enemies": [],
+      "items": [],
+      "playerLife": 5
+    },
+    {
+      "building": "Corredor 2",
+      "enemies": [],
+      "items": [],
+      "playerLife": 5
+    },
+    {
+      "building": "Segurança",
+      "enemies": [],
+      "items": [],
+      "playerLife": 5
+    }
+  ],
+  "missionResult": "Missão concluída com sucesso!"
+}

@@ -1,0 +1,104 @@
+{
+  "entryAnalysis": [],
+  "movements": [
+    {
+      "building": "Heliporto",
+      "enemies": [
+        {
+          "name": "badguy1",
+          "life": 50,
+          "power": 5
+        },
+        {
+          "name": "badguy1",
+          "life": 50,
+          "power": 5
+        },
+        {
+          "name": "badguy2",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy2",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy12",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy12",
+          "life": 50,
+          "power": 15
+        }
+      ],
+      "items": [],
+      "playerLife": 100
+    },
+    {
+      "building": "Escada 6",
+      "enemies": [],
+      "items": [
+        "colete"
+      ],
+      "playerLife": 65
+    },
+    {
+      "building": "Camaratas",
+      "enemies": [
+        {
+          "name": "badguy7",
+          "life": 50,
+          "power": 20
+        },
+        {
+          "name": "badguy7",
+          "life": 50,
+          "power": 20
+        }
+      ],
+      "items": [
+        "kit de vida"
+      ],
+      "playerLife": 95
+    },
+    {
+      "building": "Escada 5",
+      "enemies": [
+        {
+          "name": "badguy16",
+          "life": 50,
+          "power": 15
+        },
+        {
+          "name": "badguy16",
+          "life": 50,
+          "power": 15
+        }
+      ],
+      "items": [],
+      "playerLife": 75
+    },
+    {
+      "building": "Laboratório",
+      "enemies": [
+        {
+          "name": "badguy20",
+          "life": 50,
+          "power": 20
+        },
+        {
+          "name": "badguy20",
+          "life": 50,
+          "power": 20
+        }
+      ],
+      "items": [],
+      "playerLife": 80
+    }
+  ],
+  "missionResult": "Missão concluída com sucesso!"
+}
